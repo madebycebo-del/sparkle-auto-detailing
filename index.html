@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Mobile Car Detailing | We Come To You</title>
+    <meta name="description" content="Professional mobile car detailing and car wash services. We bring the detail studio to your doorstep. Book instantly via WhatsApp.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            500: '#22c55e', // WhatsApp Green vibe
+                            600: '#16a34a',
+                            900: '#14532d',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#171717',
+                            700: '#262626',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.95)), url('./images/hero.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass-card {
+            background: rgba(23, 23, 23, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+
+        /* Subtle magnetic button effect via CSS on hover */
+        .btn-magnetic {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .btn-magnetic:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(34, 197, 94, 0.4);
+        }
+        .btn-magnetic:active {
+            transform: translateY(1px) scale(0.98);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="absolute inset-0 bg-dark-900/80 backdrop-blur-md border-b border-white/5"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold tracking-tight text-white uppercase">Sparkle<span class="text-brand-500">Auto</span></span>
+                    <span class="text-xs text-gray-400 tracking-widest uppercase mt-[-2px]">Mobile Detailing</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Services</a>
+                    <a href="#work" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Our Work</a>
+                    <a href="#areas" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Areas</a>
+                </div>
+
+                <a href="#book" class="hidden md:flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all btn-magnetic">
+                    <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+                    Book Now
+                </a>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden text-gray-300 hover:text-white p-2">
+                    <i class="ph ph-list text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[100dvh] flex items-center justify-center hero-bg pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full flex flex-col items-start md:items-center text-left md:text-center">
+            
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6 backdrop-blur-sm">
+                <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                </span>
+                <span class="text-xs font-medium text-gray-300 uppercase tracking-wide">Available in Sandton & Surrounds</span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-[1.1] text-white max-w-4xl mb-6">
+                Premium Mobile <br class="hidden md:block"/> Car Detailing. <span class="text-gray-500">At Your Door.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mb-10 leading-relaxed">
+                We bring the detail studio to your home or office. From essential washes to full ceramic coatings, done right.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                <a href="#book" class="flex items-center justify-center gap-2 bg-brand-500 text-white px-8 py-4 rounded-xl font-semibold text-lg btn-magnetic w-full sm:w-auto">
+                    <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                    Book via WhatsApp
+                </a>
+                <a href="#services" class="flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 text-white border border-white/10 px-8 py-4 rounded-xl font-semibold text-lg transition-colors w-full sm:w-auto">
+                    View Services
+                </a>
+            </div>
+
+            <div class="mt-12 flex items-center gap-6 justify-start md:justify-center w-full">
+                <div class="flex -space-x-4">
+                    <img class="w-10 h-10 rounded-full border-2 border-dark-900" src="https://i.pravatar.cc/100?img=11" alt="Customer">
+                    <img class="w-10 h-10 rounded-full border-2 border-dark-900" src="https://i.pravatar.cc/100?img=32" alt="Customer">
+                    <img class="w-10 h-10 rounded-full border-2 border-dark-900" src="https://i.pravatar.cc/100?img=15" alt="Customer">
+                    <div class="w-10 h-10 rounded-full border-2 border-dark-900 bg-dark-800 flex items-center justify-center text-xs font-bold">+200</div>
+                </div>
+                <div class="flex flex-col text-sm text-gray-400">
+                    <div class="flex text-yellow-500 text-sm">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <span>4.9/5 from Local Clients</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- How It Works Section -->
+    <section class="py-24 bg-dark-900 relative border-b border-white/5" id="how-it-works">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">Effortless Booking</h2>
+                <p class="text-gray-400 text-lg">Your car detailed in three simple steps. No driving, no waiting in lines.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <!-- Connecting line for desktop -->
+                <div class="hidden md:block absolute top-12 left-[16%] right-[16%] h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+
+                <div class="glass-card rounded-3xl p-8 flex flex-col items-center text-center relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-dark-800 border border-white/10 flex items-center justify-center mb-6 shadow-xl text-brand-500">
+                        <i class="ph ph-chat-circle-text text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">1. Message Us</h3>
+                    <p class="text-gray-400 leading-relaxed">Send a quick WhatsApp with your location and what your car needs.</p>
+                </div>
+
+                <div class="glass-card rounded-3xl p-8 flex flex-col items-center text-center relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-dark-800 border border-white/10 flex items-center justify-center mb-6 shadow-xl text-brand-500">
+                        <i class="ph ph-calendar-check text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">2. Choose a Time</h3>
+                    <p class="text-gray-400 leading-relaxed">We'll confirm a suitable time slot. We operate 7 days a week.</p>
+                </div>
+
+                <div class="glass-card rounded-3xl p-8 flex flex-col items-center text-center relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-500/10 border border-brand-500/20 flex items-center justify-center mb-6 shadow-xl text-brand-500">
+                        <i class="ph ph-sparkle text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">3. We Do The Rest</h3>
+                    <p class="text-gray-400 leading-relaxed">We arrive fully equipped with water, power, and premium products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing -->
+    <section class="py-24 bg-dark-900 relative" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-white mb-4">Our Services</h2>
+                    <p class="text-gray-400 text-lg max-w-xl">Transparent pricing. Premium results. No hidden call-out fees for standard areas.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Express Wash -->
+                <div class="glass-card rounded-[2rem] p-8 flex flex-col h-full hover:border-white/10 transition-colors">
+                    <div class="mb-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-gray-300 uppercase tracking-widest mb-4">Essential</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Maintenance Wash</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bold text-white">R300</span>
+                            <span class="text-gray-500 font-medium">/car</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10 overflow-hidden flex-grow">
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Snow foam pre-wash & hand wash</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Wheel faces & tires cleaned + shined</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Thorough interior vacuum (seats, mats, boot)</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Interior wipe down & window clean</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#book" class="w-full py-3.5 rounded-xl border border-white/10 flex items-center justify-center text-sm font-semibold hover:bg-white/5 transition-colors mt-auto">Book Maintenance</a>
+                </div>
+
+                <!-- Deep Detail (Popular) -->
+                <div class="glass-card rounded-[2rem] p-8 flex flex-col h-full border-brand-500/30 relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1 bg-brand-500"></div>
+                    <div class="absolute -top-24 -right-24 w-48 h-48 bg-brand-500/10 blur-[50px] rounded-full"></div>
+                    
+                    <div class="mb-8 relative z-10">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-xs font-semibold text-brand-500 uppercase tracking-widest mb-4">Most Popular</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Deep Detail</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-4xl font-bold text-white">R850</span>
+                            <span class="text-gray-500 font-medium">/car</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10 relative z-10 flex-grow">
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Everything in Maintenance Wash</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Clay bar treatment & iron decontamination</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">High-quality machine wax applied (3-month protection)</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Deep leather clean & condition / upholstery spot clean</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Engine bay light detail</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#book" class="w-full py-3.5 rounded-xl bg-brand-500 text-white flex items-center justify-center text-sm font-semibold hover:bg-brand-600 transition-colors btn-magnetic mt-auto relative z-10">Book Deep Detail</a>
+                </div>
+
+                <!-- Paint Correction / Ceramic -->
+                <div class="glass-card rounded-[2rem] p-8 flex flex-col h-full hover:border-white/10 transition-colors">
+                    <div class="mb-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-gray-300 uppercase tracking-widest mb-4">Premium</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Paint Correction</h3>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-sm text-gray-500 align-top mr-1">from</span>
+                            <span class="text-4xl font-bold text-white">R2,500</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-400 text-sm mb-6 pb-6 border-b border-white/5">Restore your paint's original mirror finish by removing swirls, light scratches, and oxidation.</p>
+                    
+                    <ul class="space-y-4 mb-10 overflow-hidden flex-grow">
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Full exterior decontamination</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">1 or 2-step machine polish/correction</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Ceramic sealant application</span>
+                        </li>
+                        <li class="flex gap-3 text-gray-300">
+                            <i class="ph-fill ph-check-circle text-brand-500 text-lg shrink-0 mt-0.5"></i>
+                            <span class="leading-snug">Optional: Full Ceramic Coating (POA)</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#book" class="w-full py-3.5 rounded-xl border border-white/10 flex items-center justify-center text-sm font-semibold hover:bg-white/5 transition-colors mt-auto">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Proof / Gallery -->
+    <section class="py-24 bg-dark-900 overflow-hidden border-t border-white/5" id="work">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-white mb-4">The Results Speak.</h2>
+                <p class="text-gray-400 text-lg">Swipe to see the difference professional detailing makes.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Image 1 -->
+                <div class="rounded-[2.5rem] overflow-hidden aspect-[4/3] relative group">
+                    <img src="./images/before-after.png" alt="Before and After Interior Detailing" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-8">
+                        <h4 class="text-white font-bold text-xl">Interior Restoration</h4>
+                        <p class="text-gray-300 text-sm">Deep Detail Package</p>
+                    </div>
+                </div>
+                <!-- Image 2 -->
+                <div class="rounded-[2.5rem] overflow-hidden aspect-[4/3] relative group">
+                    <img src="./images/detailer-at-work.png" alt="Mobile Detailing Process" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 via-transparent to-transparent"></div>
+                    <div class="absolute inset-0 ring-1 ring-inset ring-white/10 rounded-[2.5rem]"></div>
+                     <div class="absolute bottom-6 left-8">
+                        <h4 class="text-white font-bold text-xl">At Your Home</h4>
+                        <p class="text-gray-300 text-sm">Mobile Paint Correction Setup</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-32 relative overflow-hidden" id="book">
+        <div class="absolute inset-0 bg-brand-900/20"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-500/20 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">Ready to drive a new car again?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Skip the queue at the local car wash. Book a professional detailer to come to you today.</p>
+            
+            <div class="glass-card rounded-3xl p-2 inline-flex flex-col sm:flex-row shadow-2xl relative border-white/20 mx-auto max-w-md w-full">
+                <!-- This links to the detailer's actual WhatsApp number -->
+                <a href="https://wa.me/27000000000?text=Hi%2C%20I%20would%20like%20to%20book%20a%20mobile%20detailing%20appointment." target="_blank" class="flex-1 bg-brand-500 text-white rounded-2xl py-4 px-8 font-bold text-lg flex items-center justify-center gap-2 hover:bg-brand-600 transition-colors btn-magnetic">
+                    <i class="ph-fill ph-whatsapp-logo text-2xl"></i>
+                    Message on WhatsApp
+                </a>
+            </div>
+            
+            <p class="text-sm text-gray-500 mt-6 flex items-center justify-center gap-2">
+                <i class="ph ph-clock text-brand-500"></i> Usually responds within 15 minutes
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 pt-20 pb-10 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="md:col-span-1">
+                    <span class="text-xl font-bold tracking-tight text-white uppercase mb-4 block">Sparkle<span class="text-brand-500">Auto</span></span>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Premium mobile car detailing services bringing the studio experience to your driveway.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Maintenance Wash</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Deep Detail</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Paint Correction</a></li>
+                        <li><a href="#" class="hover:text-brand-500 transition-colors">Interior Restoration</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Service Areas</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>Sandton</li>
+                        <li>Fourways</li>
+                        <li>Midrand</li>
+                        <li>Bryanston</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-2"><i class="ph ph-whatsapp-logo text-brand-500 text-lg"></i> 071 234 5678</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-instagram-logo text-brand-500 text-lg"></i> @sparkleauto.sa</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-xs text-gray-600">© 2026 SparkleAuto Detailing. All rights reserved.</span>
+                <span class="text-xs text-gray-600 flex items-center gap-1">Built by <a href="#" class="text-gray-400 hover:text-white transition-colors">MadeByCebo</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA (Mobile only) -->
+    <a href="https://wa.me/27000000000?text=Hi%2C%20I%20would%20like%20to%20book%20a%20car%20detail." target="_blank" class="md:hidden fixed bottom-6 right-6 w-14 h-14 bg-brand-500 rounded-full flex items-center justify-center text-white shadow-2xl shadow-brand-500/40 z-50 hover:scale-105 transition-transform">
+        <i class="ph-fill ph-whatsapp-logo text-3xl"></i>
+    </a>
+
+    <script>
+        // Simple script to handle navbar transparency on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
